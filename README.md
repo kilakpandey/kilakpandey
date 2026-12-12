@@ -9,6 +9,7 @@ I'm passionate about Machine Learning, Data Science, and building practical AI s
 I enjoy learning how intelligent systems work, experimenting with ML algorithms, and turning ideas into working projects.
 
 ### 🚀 Currently Working On
+
 - Strengthening my Machine Learning foundations.
 - Exploring ML algorithms and model optimization.
 - Building practical Machine Learning projects.
@@ -36,14 +37,16 @@ I enjoy learning how intelligent systems work, experimenting with ML algorithms,
 
 ### 📂 Featured Projects
 
-- 🐍 **Python Basics** – Python fundamentals and programming exercises.
+- ❤️ **Heart Disease Prediction System** – A Machine Learning classification project to predict the likelihood of heart disease.
 - 🎮 **Rock Paper Scissors** – A simple game built using Python.
 - 🧮 **Calculator CLI** – A command-line calculator built using Python.
 
 ### 🚀 Currently Building
+
 - 🎬 **Movie Recommendation System** – A content-based recommendation system using Python, Pandas, cosine similarity and Streamlit.
 
 ### 🌱 Currently Learning
+
 - Core Machine Learning algorithms
 - Regression and Classification
 - Feature Engineering
@@ -51,6 +54,7 @@ I enjoy learning how intelligent systems work, experimenting with ML algorithms,
 - Statistics for Machine Learning
 
 ### 🤝 Open to Collaborate On
+
 - Machine Learning projects
 - Open-source contributions
 - Practical AI/ML solutions
@@ -59,6 +63,7 @@ I enjoy learning how intelligent systems work, experimenting with ML algorithms,
 
 To become a Machine Learning Architect and build scalable, reliable, and impactful AI systems that solve meaningful real-world problems.
 
----
+### 🌐 Connect With Me
 
-⭐ *Learning continuously, building consistently, and improving with every project.*
+- 💼 **LinkedIn:** [Kilak Pandey](https://www.linkedin.com/in/kilakpandey/)
+- 🐙 **GitHub:** [kilakpandey](https://github.com/kilakpandey)
